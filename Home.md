@@ -1,4 +1,4 @@
-#Welcome to the AlyaBot_MD wiki!
+# Welcome to the AlyaBot_MD wiki!
 
 ## 💻 Instalación por plataforma
 
